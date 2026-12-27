@@ -1,67 +1,33 @@
-###
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/satyaadhiyaksa/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/satyaadhiyaksa/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=3FB950&center=true&vCenter=true&width=620&lines=Hola!+I'm+Satya;I+make+small+chips+do+big+things;and+then+I+go+hide+in+the+mountains" alt="Hola! I'm Satya" />
 </div>
 
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=satyaadhiyaksaardy.satyaadhiyaksaardy&"  />
-</div>
-
-###
-
-<h1 align="center">Hola!👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">
-🌏 Greetings from Indonesia! I'm Satya Adhiyaksa. <br><br>
-🚀 Thriving in the intricate world of backend development. <br>
-📘 Currently deep diving into Go, and always hungry for knowledge. <br>
-🌄 Nature lover? Absolutely! Hiking is my escape. <br>
-❓ Curious about what makes technology tick and inspired by the endless possibilities it offers.
+<p align="center">
+  <a href="https://satyaadhiyaksa.com">satyaadhiyaksa.com</a> ·
+  <a href="https://www.linkedin.com/in/satyaadhiyaksa/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/satyaadhiyaksa/">Instagram</a> ·
+  <a href="https://medium.com/@satyaadhiyaksa">Medium</a>
 </p>
 
-###
+From Indonesia, living in Taipei. Firmware by day: if it has a microcontroller, I want to know what it's doing. Rust on the side, because the compiler yelling at me is cheaper than therapy. Weekends are for trails: 51 hikes in Taiwan so far, the highest at 3,886 m.
 
-<h3 align="left">🛠 Language and tools</h3>
+### Fun facts
 
-###
+- My desk buddy [Cuby](https://github.com/satyaadhiyaksa/cuby) is an ESP32 living in a 3D-printed Cubone. It runs my pomodoros and cries if I'm gone for more than an hour.
+- My CCTV recorder is called [barad-dur](https://github.com/satyaadhiyaksa/barad-dur). Yes, like the tower with the big eye.
+- [jepret](https://github.com/satyaadhiyaksa/jepret) is the Javanese word for a camera shutter's click. It is also my screenshot tool.
+- [wicara](https://github.com/satyaadhiyaksa/wicara) means "speech". It is a terminal messenger where your contact is a public key, not a phone number.
+- The CMS behind my website runs on a Jetson Nano at home. If the site is slow, someone probably tripped over the cable.
+- I turned my Strava history into a hex-map game: [TILAS](https://tilas.satyaadhiyaksa.com).
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-</div>
+### Tools
 
-###
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,ts,arduino,docker,linux" height="36" alt="C, C++, Rust, Go, Python, TypeScript, Arduino, Docker, Linux" />
 
-<h3 align="left">🔥   My Stats :</h3>
-
-###
+### Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=satyaadhiyaksaardy&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=satyaadhiyaksa&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5" height="200" alt="streak graph" />
+  <br>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=satyaadhiyaksa.satyaadhiyaksa" alt="visitors" />
 </div>
-
